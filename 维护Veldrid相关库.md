@@ -12,6 +12,7 @@
     - [Veldrid.Maui.SPIRV](https://www.nuget.org/packages/Veldrid.Maui.SPIRV/)
     - [Veldrid.Maui.NativeLibraryLoader](https://www.nuget.org/packages/Veldrid.Maui.NativeLibraryLoader/)
 ## 版本
+要保证dll能覆盖官方dll，需要dll的版本大于官方的，其与csproj中设置的AssemblyVersion或Version相关。
 根据官方包的版本的发布规律, 确保最后数字或者小版本数字是官方包版本的10倍, 以此确保在一个大版本周期内能覆盖官方包
 例如
 - 官方Veldrid为4.9.0，我的是4.9.10
