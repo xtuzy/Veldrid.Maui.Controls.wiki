@@ -11,3 +11,5 @@
     - Yang.Veldrid.VK
     - [Veldrid.Maui.SPIRV](https://www.nuget.org/packages/Veldrid.Maui.SPIRV/)
     - [Veldrid.Maui.NativeLibraryLoader](https://www.nuget.org/packages/Veldrid.Maui.NativeLibraryLoader/)
+
+发布包时，当前未在csproj中设置包名的请勿再修改，请使用如`dotnet pack -c Release Vk.csproj -p:PackageID=Yang.Veldrid.VK` 这样的命令修正包名
