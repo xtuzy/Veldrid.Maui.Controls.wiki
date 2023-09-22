@@ -12,6 +12,9 @@
     - [Veldrid.Maui.SPIRV](https://www.nuget.org/packages/Veldrid.Maui.SPIRV/)
     - [Veldrid.Maui.NativeLibraryLoader](https://www.nuget.org/packages/Veldrid.Maui.NativeLibraryLoader/)
 ## 版本
-包的版本的最后的数字是官方包版本的10倍, 以此确保在一个大版本周期内能覆盖官方包
+根据官方包的版本的发布规律, 确保最后数字或者小版本数字是官方包版本的10倍, 以此确保在一个大版本周期内能覆盖官方包
+例如
+- 官方Veldrid为4.9.0，我的是4.9.10
+- 官方VK为1.0.25，我的是1.0.250
 ## 发布
 发布包时，当前未在csproj中设置包名的请勿再修改，请使用如`dotnet pack -c Release Vk.csproj -p:PackageID=Yang.Veldrid.VK` 这样的命令修正包名
